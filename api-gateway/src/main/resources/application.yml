@@ -6,13 +6,10 @@ spring:
     gateway:
       server:
         webflux:
-          discovery:
+          discovery: # Cho phép gateway tự động định tuyến theo tên service đã đăng ký trong consul.
             locator:
               enabled: true
               lower-case-service-id: true
-    loadbalancer:
-      retry:
-        enabled: true
 
   security:
     oauth2:
